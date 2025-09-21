@@ -1,3 +1,3 @@
 ## Options
-- [Sorting](Options_sorting)
+- [Sorting](Options-sorting)
 - [Filtering](Options/Filtering)
