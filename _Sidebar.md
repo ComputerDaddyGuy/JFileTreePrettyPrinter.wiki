@@ -1,3 +1,7 @@
+## Usage
+- [Import dependency](Usage-‐-Import-dependency)
+- [Errors](Usage-‐-Errors)
+
 ## Options
 - [Sorting](Options-‐-Sorting)
 - [Filtering](Options-‐-Filtering)
@@ -5,3 +9,6 @@
 - [Compact directories](Options-‐-Compact-directories)
 - [Child limit](Options-‐-Child-limit)
 - [Max depth](Options-‐-Max-depth)
+
+## Utils
+- [Path predicates](Utils-‐-Path-predicates)
