@@ -11,4 +11,5 @@
 - [Max depth](Options-‐-Max-depth)
 
 ## Utils
-- [Path predicates](Utils-‐-Path-predicates)
+- [PathUtils](Utils---PathUtils)
+- [PathPredicates](Utils-‐-Path-predicates)
