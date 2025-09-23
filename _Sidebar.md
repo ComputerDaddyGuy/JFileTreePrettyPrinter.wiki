@@ -1,7 +1,6 @@
 ## General
 - [Import dependency](General-‐-Import-dependency)
 - [Usage](General-‐-Usage)
-- [Errors](General-‐-Errors)
 
 ## Options
 - [Sorting](Options-‐-Sorting)
