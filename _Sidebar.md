@@ -11,5 +11,5 @@
 - [Max depth](Options-‐-Max-depth)
 
 ## Utils
-- [PathUtils](Utils---PathUtils)
+- [PathUtils](Utils-‐-PathUtils)
 - [PathPredicates](Utils-‐-PathPredicates)
