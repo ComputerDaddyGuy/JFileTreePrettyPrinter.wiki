@@ -1,4 +1,4 @@
-## Filtering
+# Filtering
 Files and directories can be selectively included or excluded using a custom `Predicate<Path>`.
 
 Filtering is **recursive by default**: directory's contents will always be traversed.
