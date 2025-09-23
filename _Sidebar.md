@@ -12,4 +12,4 @@
 
 ## Utils
 - [PathUtils](Utils---PathUtils)
-- [PathPredicates](Utils-‐-Path-predicates)
+- [PathPredicates](Utils-‐-PathPredicates)
