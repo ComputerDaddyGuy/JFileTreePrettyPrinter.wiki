@@ -1,4 +1,4 @@
-## Emojis ❤️
+# Emojis ❤️
 If your terminal supports them, you can choose to use emojis.
 Folders will have the "📂" emoji, and files will have an emoji depending on their extension (when applicable).
 
