@@ -9,6 +9,7 @@
 - [Compact directories](Options-‐-Compact-directories)
 - [Child limit](Options-‐-Child-limit)
 - [Max depth](Options-‐-Max-depth)
+- [Line extension](Options-‐-Line-extension)
 
 ## Utils
 - [PathUtils](Utils-‐-PathUtils)
