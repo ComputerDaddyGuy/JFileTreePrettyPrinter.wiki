@@ -5,6 +5,7 @@
 - Limit displayed children (fixed value or dynamically)
 - Compact directory chains
 - Maximum depth
+- Custom line extension (comment, file details, etc.)
 - Various styles for tree rendering
 
 > [!CAUTION]
