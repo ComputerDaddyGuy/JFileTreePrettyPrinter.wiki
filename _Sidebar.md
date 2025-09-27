@@ -12,5 +12,4 @@
 - [Line extension](Options-‐-Line-extension)
 
 ## Utils
-- [PathUtils](Utils-‐-PathUtils)
 - [PathPredicates](Utils-‐-PathPredicates)
