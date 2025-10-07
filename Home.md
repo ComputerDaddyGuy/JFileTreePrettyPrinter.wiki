@@ -1,13 +1,12 @@
 # JFileTreePrettyPrint
-**A lightweight Java library for printing directory structures in a clean, tree-like format.**
-- Sorting & filtering
-- Emoji support 🎉
-- Limit displayed children (fixed value or dynamically)
-- Compact directory chains
-- Maximum depth
-- Custom line extension (comment, file details, etc.)
-- Various styles for tree rendering
 
-> [!CAUTION]
-> This lib was developed just for fun, and has not been thoroughly tested!  
-> May not be suitable for production code 😊
+**A lightweight and flexible Java library to pretty-print directory structures — ideal for documentation, project overviews, or CLI tools.** 
+
+Supports various [options](#options) to customize the directories scanning and rendering:
+- Filtering & sorting files and folders
+- Emojis as file icons 🎉
+- Limit displayed children of a folder (fixed value or dynamically)
+- Custom line extension (comment, file details, etc.)
+- Compact directory chains
+- Maximum scanning depth
+- Various styles for tree rendering
